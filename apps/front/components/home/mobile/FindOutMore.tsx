@@ -75,43 +75,40 @@ export default function FindOutMore() {
                                     <ImageWrapper src={IMGFoundryBadge.src} alt='' />
                                 </div>
                                 <div className='text-[3.4vw] mb-[3vw] font-normal leading-[4.4vw]'>
-                                    If you&apos;re hacking on any of these projects<br/>and would like to share your experience,<br/>please submit a talk:
+                                    The schedule is out! 29 talks (plus the opening) on the plumbing of open source AI, all day Sunday in room UB2.252A:
                                 </div>
                                 <div className='flex flex-col gap-[1.2vw]'>
                                     <div className='uppercase text-[2.8vw] font-bold'>
                                         <SVGProjectArrowDown className='inline-block w-[2.6vw] mr-[1.5vw]' />
-                                        Projects
+                                        On the schedule
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Agentic coding harnesses (Shelley, Pi, OpenCode)
+                                        # Open hardware CGRA AI accelerator silicon
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Inference frameworks (ggml/llama.cpp, tinygrad, zml)
+                                        # RISC-V + llama.cpp, up to 1,000+ cores
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # AI compilers &amp; kernels (PyTorch, MLIR, Mojo, Triton)
+                                        # IREE on a bare-metal RISC-V microcontroller
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Bare metal &amp; edge AI (ExecuTorch, LiteRT, IREE)
+                                        # FP8, quantisation &amp; token costs in llama.cpp
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Physical AI (LeRobot, Dronecode, openpi)
+                                        # vLLM &amp; llm-d serving and batch inference
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Inference servers (Dynamo, Docker Model Runner, ramalama)
+                                        # Computing with light: photonic accelerators
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # Open weights training (OLMo, Unsloth, Bielik)
+                                        # Physical AI companions and toolkits
                                     </div>
                                     <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # RISC-V open source AI accelerator hardware
-                                    </div>
-                                    <div className='font-light ml-[0.55vw] text-[3.2vw] leading-[4.2vw]'>
-                                        # AIFoundry
+                                        # Open coding harnesses &amp; AI agents
                                     </div>
                                 </div>
                                 <div className='flex justify-center mt-[3vw]'>
-                                    <Button target='_blank' as={Link} href='https://pretalx.fosdem.org/fosdem-2027/cfp' variant='secondary' content='Submit a talk' className='!font-dharma-gothic-e !font-bold !text-black !uppercase' />
+                                    <Button target='_blank' as={Link} href='https://fosdem.org/2027/schedule/track/ai-plumbers/' variant='secondary' content='See the schedule' className='!font-dharma-gothic-e !font-bold !text-black !uppercase' />
                                 </div>
                             </div>
                         </div>
@@ -128,19 +125,16 @@ export default function FindOutMore() {
                                     Conference dates: January 30 &amp; 31, 2027
                                 </div>
                                 <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
-                                    AI Plumbers Devroom: Sunday, January 31, 2027 (whole day)
+                                    AI Plumbers Devroom: Sunday, January 31, 2027, 09:00 – 16:55 CET
                                 </div>
                                 <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
-                                    Submission deadline: November 30, 2026 (AoE)
+                                    Room: UB2.252A (Lameere)
                                 </div>
                                 <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
-                                    Announcement of selected talks: December 5, 2026
-                                </div>
-                                <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
-                                    Where: FOSDEM 2027, ULB Campus Solbosch, Brussels, Belgium
+                                    Program: 29 talks plus the opening, schedule at fosdem.org
                                 </div>
                                 <div className='ml-[0.55vw] text-[3vw] p-[1vw]'>
-                                    Format: In-person talks in English, 10, 20 or 40 minutes
+                                    Where: ULB Campus Solbosch, Brussels, Belgium
                                 </div>
                             </div>
                         </div>
@@ -158,7 +152,6 @@ export default function FindOutMore() {
                     <FadeIn delay={0.8} className='mb-[8vw]'>
                         <div className='flex flex-col items-center gap-[3vw]'>
                             <Button target='_blank' as={Link} href='https://fosdem.org/2027/' variant='secondary' content='FOSDEM 2027 website' />
-                            <Button target='_blank' as={Link} href='https://github.com/aifoundry-org/fosdem/blob/main/CfP-2027.md' variant='secondary' content='More details' />
                         </div>
                     </FadeIn>
 

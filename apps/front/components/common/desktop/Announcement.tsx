@@ -12,7 +12,7 @@ export default function Header() {
     return (
         <div className={`${hideSelf && 'hidden'} flex flex-row text-sand justify-center p-4`}>
             <Link className='flex font-host-grotesk text-[1.6rem]' href="/#fosdem">
-                <div className='flex'>AI Plumbers Devroom is back at FOSDEM&#8217;27! Submit your talk by November 30!</div>
+                <div className='flex'>The AI Plumbers Devroom schedule for FOSDEM&#8217;27 is out! Sunday, January 31 in Brussels</div>
                 <div className='flex items-center'>
                     <div className='inline-block ml-[0.56vw] w-[1.53vw]'>
                         <ImageWrapper src={IMGHeaderIconArrowUpRight.src} alt="Arrow up right" />
