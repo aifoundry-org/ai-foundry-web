@@ -63,7 +63,7 @@ export default function FindOutMore() {
                             <p className='font-host-grotesk text-[3.2vw] leading-[4.5vw] font-normal'>AI Plumbers DevRoom at FOSDEM&apos;27 is a celebration of Open Source Low-level AI projects of all types and sizes – the &quot;plumbing&quot; of the AI industry</p>
                             <h3 className='uppercase font-black font-dharma-gothic-e text-[8.6vw] leading-[7vw]'>We aspire for this DevRoom to become as important to the AI community as the Linux Plumbers Conference is to the Linux community.</h3>
                             <p className='font-host-grotesk text-[3.2vw] leading-[4.5vw] font-normal'>We are bringing together the developers working on the essential &quot;plumbing&quot; of the AI industry: hardware accelerators, compilers and math kernel libraries, model quantization techniques, inference runtimes and servers, fine-tuning and training engines, edge and physical AI, distributed and rack-scale computing, and more. Together, we will spend the day discussing core designs and collaborating to solve governance problems.</p>
-                            <p className='font-host-grotesk text-[3.2vw] leading-[4.5vw] font-normal'>We are especially interested in recursive use of AI plumbing: if you build your AI plumbing project agentically, or work on open source agentic coding harnesses, we&apos;d love to hear from you! This year we are delighted to welcome new co-organizers from Hugging Face, Red Hat and Roofline AI, alongside the organizers from previous years.</p>
+                            <p className='font-host-grotesk text-[3.2vw] leading-[4.5vw] font-normal'>We are especially interested in recursive use of AI plumbing: if you build your AI plumbing project agentically, or work on open source agentic coding harnesses, come and join us! This year we are delighted to welcome new co-organizers from Hugging Face, Red Hat and Roofline AI, alongside the organizers from previous years.</p>
                         </div>
                     </FadeDown>
 
@@ -133,8 +133,11 @@ export default function FindOutMore() {
                                 <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
                                     Program: 29 talks plus the opening, schedule at fosdem.org
                                 </div>
-                                <div className='ml-[0.55vw] text-[3vw] p-[1vw]'>
+                                <div className='ml-[0.55vw] text-[3vw] border-b-[0.5px] border-sand p-[1vw]'>
                                     Where: ULB Campus Solbosch, Brussels, Belgium
+                                </div>
+                                <div className='ml-[0.55vw] text-[3vw] p-[1vw]'>
+                                    Fringe: AI Plumbers (un)conference, Monday, February 1, 10:00 – 18:00 CET
                                 </div>
                             </div>
                         </div>
@@ -152,6 +155,7 @@ export default function FindOutMore() {
                     <FadeIn delay={0.8} className='mb-[8vw]'>
                         <div className='flex flex-col items-center gap-[3vw]'>
                             <Button target='_blank' as={Link} href='https://fosdem.org/2027/' variant='secondary' content='FOSDEM 2027 website' />
+                            <Button target='_blank' as={Link} href='https://luma.com/bk6oo5w0' variant='secondary' content='Monday fringe on Luma' />
                         </div>
                     </FadeIn>
 

@@ -73,8 +73,8 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/fosdem-2027-ai-plumbers-dev-room',
-        destination: '/#fosdem',
-        permanent: false,
+        destination: 'https://fosdem.org/2027/schedule/track/ai-plumbers/',
+        permanent: true,
       },
       {
         source: '/fosdem-2026-ai-plumbers-dev-room',
